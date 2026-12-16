@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                                <item>
+                                                                                    <item>
+      <title>Version 14.0</title>
+      <description><![CDATA[Fixes the collection link at the bottom of listings: iPhone 18 Pro, 18 Pro Max, iPhone Duo, 17e and older iPhones no longer link to the Android collection, and Apple Pencils no longer link to Android tablets.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:35:24 +0000</pubDate>
+      <sparkle:version>2612161834</sparkle:version>
+      <sparkle:shortVersionString>14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v14.0/ProductUploader-14.0.zip" sparkle:edSignature="sgfCreE+IIZj1kRYd4ZXw0VkPQH2zIfW4RPvLkMDf37islOZhakaWiYbKck9jTLGCWgcb/l3Jf8fbruW5K5IBA==" length="4959354" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 13.9</title>
       <description><![CDATA[New condition: NEW/OPEN BOX. Price labels that say New, Open Box or New Open Box are now titled (NEW/OPEN BOX) instead of (SEALED), with matching description wording. Also in the grade list on the review screen.]]></description>
       <pubDate>Wed, 16 Dec 2026 18:16:26 +0000</pubDate>
