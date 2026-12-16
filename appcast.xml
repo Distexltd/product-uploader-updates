@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                            <item>
+                                                                                <item>
+      <title>Version 13.9</title>
+      <description><![CDATA[New condition: NEW/OPEN BOX. Price labels that say New, Open Box or New Open Box are now titled (NEW/OPEN BOX) instead of (SEALED), with matching description wording. Also in the grade list on the review screen.]]></description>
+      <pubDate>Wed, 16 Dec 2026 18:16:26 +0000</pubDate>
+      <sparkle:version>2612161815</sparkle:version>
+      <sparkle:shortVersionString>13.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v13.9/ProductUploader-13.9.zip" sparkle:edSignature="upbnsSAfAX8EEEe64x2f4e3m6D3olHpxBRmF+Tnl437sInfqgKJtU38fGjO+L6ZpTLiIo/3CNj2vqfd48cb5CQ==" length="4959265" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 13.8</title>
       <description><![CDATA[New AI option: GPT-6.1 Terra (Settings > AI > OpenAI, on trial). Phones, tablets and watches photographed without a price label now need model and grade filling in by hand. Both API key boxes always shown.]]></description>
       <pubDate>Sat, 12 Dec 2026 20:35:24 +0000</pubDate>
