@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                                    <item>
+                                                                                        <item>
+      <title>Version 14.1</title>
+      <description><![CDATA[Microsoft Surface Pro and Surface Go are now filed under Laptops instead of Tablets, so they no longer appear in the Android Tablet collection.]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:01:48 +0000</pubDate>
+      <sparkle:version>2612231200</sparkle:version>
+      <sparkle:shortVersionString>14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v14.1/ProductUploader-14.1.zip" sparkle:edSignature="4cTLEzoniDuYm2xlcTdhRJ/agzuHsVCNJdcAKN5DLcek3joxR8aHRvZHbqeaSgWnWBYKW+/VGqIOQ+jSk8WMDQ==" length="4961093" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 14.0</title>
       <description><![CDATA[Fixes the collection link at the bottom of listings: iPhone 18 Pro, 18 Pro Max, iPhone Duo, 17e and older iPhones no longer link to the Android collection, and Apple Pencils no longer link to Android tablets.]]></description>
       <pubDate>Wed, 16 Dec 2026 18:35:24 +0000</pubDate>
