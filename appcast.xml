@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                                        <item>
+                                                                                            <item>
+      <title>Version 14.2</title>
+      <description><![CDATA[VR headsets (PlayStation VR, VR2 and Meta Quest) are now tagged as headsets even when the title says with Controllers. VR straps, cables, cases and adapters are tagged as accessories instead of headsets or consoles.]]></description>
+      <pubDate>Wed, 23 Dec 2026 20:36:10 +0000</pubDate>
+      <sparkle:version>2612232035</sparkle:version>
+      <sparkle:shortVersionString>14.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v14.2/ProductUploader-14.2.zip" sparkle:edSignature="Zjuj1zpul/4teX6rtyEur8EZGvLuzFFwdo6VxRz+hJosJh0Edxju/SvAKc+i0PU00BBBvSem608vRb6tlnD6CA==" length="4962311" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 14.1</title>
       <description><![CDATA[Microsoft Surface Pro and Surface Go are now filed under Laptops instead of Tablets, so they no longer appear in the Android Tablet collection.]]></description>
       <pubDate>Wed, 23 Dec 2026 12:01:48 +0000</pubDate>
