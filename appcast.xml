@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                                            <item>
+                                                                                                <item>
+      <title>Version 14.3</title>
+      <description><![CDATA[Stock numbers now come only from the square code on the label. The AI no longer guesses them. If the code cannot be read (blurry photo or old round sticker) the stock number is left blank and must be typed in Review; typing just the 5 digits is enough. Blurry codes are also read more often.]]></description>
+      <pubDate>Thu, 24 Dec 2026 11:28:43 +0000</pubDate>
+      <sparkle:version>2612241127</sparkle:version>
+      <sparkle:shortVersionString>14.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v14.3/ProductUploader-14.3.zip" sparkle:edSignature="WKN41R5rieTpHKLgNHivWpsRPXKw3udY8TJOK1ZDZyb9tWWyRubjqyxVRH/SBaZAM9gjiIT2M/qj7TCaCluPBA==" length="4966381" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 14.2</title>
       <description><![CDATA[VR headsets (PlayStation VR, VR2 and Meta Quest) are now tagged as headsets even when the title says with Controllers. VR straps, cables, cases and adapters are tagged as accessories instead of headsets or consoles.]]></description>
       <pubDate>Wed, 23 Dec 2026 20:36:10 +0000</pubDate>
