@@ -2,7 +2,16 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Product Uploader Updates</title>
-                                                                                                <item>
+                                                                                                    <item>
+      <title>Version 14.4</title>
+      <description><![CDATA[Second photos: a Same item? strip in Review joins two photos of one item, plus Combine photos and Add to listing. Typed stock numbers always get a capital M.]]></description>
+      <pubDate>Thu, 24 Dec 2026 11:52:32 +0000</pubDate>
+      <sparkle:version>2612241151</sparkle:version>
+      <sparkle:shortVersionString>14.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Distexltd/product-uploader-updates/releases/download/v14.4/ProductUploader-14.4.zip" sparkle:edSignature="yKVCGwXwDrjbMPRhgCYfLhvXWJebyNmJAN/TInc564WyWFx0H8yKOark9JJhSMJ/p0rsMlKoKpPFguY0IuLhAg==" length="5089974" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 14.3</title>
       <description><![CDATA[Stock numbers now come only from the square code on the label. The AI no longer guesses them. If the code cannot be read (blurry photo or old round sticker) the stock number is left blank and must be typed in Review; typing just the 5 digits is enough. Blurry codes are also read more often.]]></description>
       <pubDate>Thu, 24 Dec 2026 11:28:43 +0000</pubDate>
